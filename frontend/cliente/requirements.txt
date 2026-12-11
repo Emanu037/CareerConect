@@ -1,0 +1,27 @@
+# Framework principal
+fastapi
+uvicorn[standard]
+
+# Modelos e validação
+pydantic
+email-validator
+
+# Autenticação e segurança
+python-jose[cryptography]
+passlib[bcrypt]
+PyJWT
+
+# Uploads e formulários
+python-multipart
+
+# Banco de dados
+sqlalchemy
+
+# Utilitários opcionais
+python-dotenv
+alembic
+
+bcrypt==4.0.1
+
+requests
+tk
