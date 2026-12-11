@@ -1,4 +1,4 @@
-# CareerConnect- Oferta e busca de empregos
+# CareerConnect - Oferta e busca de empregos API
 Aplicação cliente-servidor desenvolvida com **FastAPI** para cadastro, autenticação e gerenciamento de perfis de **usuários (candidatos)** e **empresas**, estruturada com comunicação HTTP entre cliente e servidor, validação de dados e autenticação via **JWT**.
 
 O sistema é dividido em dois módulos principais:
